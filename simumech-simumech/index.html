@@ -28,11 +28,11 @@ header.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--b
 .btn{display:inline-flex;align-items:center;gap:9px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px;font-size:.95rem;transition:transform .2s,box-shadow .2s;border:0;cursor:pointer}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--accent)}
 .btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
-.hero{background:radial-gradient(900px 520px at 88% 0%, #1e73be66, transparent 62%), radial-gradient(700px 500px at 0% 100%, #1e73be33, transparent 60%), #14181e;color:#fff;min-height:min(82vh,760px);display:flex;align-items:center;position:relative;overflow:hidden}
+.hero{background:linear-gradient(100deg, rgba(10,12,16,.84) 0%, rgba(10,12,16,.55) 48%, rgba(10,12,16,.12) 100%), url('img/photo-1.jpg') center/cover;color:#fff;min-height:min(82vh,760px);display:flex;align-items:center;position:relative;overflow:hidden}
 .hero .wrap{padding:90px 0;position:relative}
 .hero.center .wrap{text-align:center;display:flex;flex-direction:column;align-items:center}.hero.center h1{max-width:18ch}.hero.center .ctas{justify-content:center}.hero.center .eyebrow::before{display:none}
 .hero.split .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,70px);align-items:center;padding:70px 0}
-.hero.split figure{position:relative}.hero.split figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);box-shadow:0 40px 80px -40px rgba(0,0,0,.55)}
+.hero.split figure{position:relative}.hero.split figure img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--r);box-shadow:0 40px 80px -40px rgba(0,0,0,.55)}
 .hero.split figure::before{content:'';position:absolute;inset:auto -14px -14px auto;width:60%;height:60%;border:2px solid var(--accent);border-radius:var(--r);z-index:-1}
 .hero.split .eyebrow{color:var(--accent)}.hero.split .btn.ghost{color:#fff}
 .hero.type h1{font-size:clamp(2.8rem,7.5vw,6rem);max-width:14ch}
@@ -62,7 +62,7 @@ section{padding:clamp(64px,9vw,120px) 0}
 .card h3{font-size:1.35rem;margin-bottom:10px}
 .card p{opacity:.75;font-size:.98rem}
 .about{background:var(--soft)}
-.about .wrap{display:grid;grid-template-columns:1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.about .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
 .about img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 30px 60px -30px rgba(0,0,0,.4)}
 .about p+p{margin-top:16px}
 .about p{font-size:1.06rem;opacity:.85}
@@ -120,13 +120,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;
 <div class="concept">Concept redesign prepared for <strong>SIMUMECH</strong> by OMNATIX — not the official website. <a href="mailto:omnatix@gmail.com?subject=Website%20concept%20for%20SIMUMECH&amp;body=Hi%20Marshall%2C%20I%20saw%20the%20new%20website%20concept%20for%20SIMUMECH.%20I&#39;d%20like%20to%20chat%20about%20making%20it%20live.">Get this design →</a></div>
 
 <header class="nav"><div class="wrap">
-  <a class="brand" href="#top"><img src="https://simumech.com/wp-content/uploads/2026/07/logo.avif" alt="SIMUMECH logo" onerror="this.remove()"><span>SIMUMECH</span></a>
-  <nav class="links"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="brand" href="#top"><img src="img/logo.png" alt="SIMUMECH logo" onerror="this.remove()"><span>SIMUMECH</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
   <a class="btn" href="tel:+27125677868"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> +27 12 567 7868</a>
 </div></header>
 
 <main id="top">
-<section class="hero type"><div class="shape"></div><div class="wrap">
+<section class="hero undefined"><div class="wrap">
   <div>
     <div class="eyebrow">Mechanical Engineering Excellence</div>
     <h1>Mechanical Consulting Engineers Serving South Africa And Beyond</h1>
@@ -157,10 +157,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;
     <p>SimuMech is a mechanical engineering consulting firm based in Pretoria, supporting clients across South Africa, Australia and worldwide. We help process plants, mines, manufacturers and fabricators with FEA, pipe stress analysis, pressure vessel and storage tank design, mechanical design and engineering verification.</p><p>Our team works with you to define the engineering scope, assess your design and prepare the calculations and drawings your project requires.</p>
     <div class="hl"><div><h3>Global Reach</h3><p>We serve clients in South Africa, Australia and worldwide.</p></div><div><h3>Broad Expertise</h3><p>We cover FEA, piping, vessels, tanks, structures and design verification.</p></div><div><h3>Collaborative Process</h3><p>We work with you to define scope and deliverables for your project.</p></div></div>
   </div>
-  
+  <img class="reveal" src="img/photo-2.jpg" alt="Chemical processing plant at dusk with illuminated tanks and towers" loading="lazy" onerror="this.remove()">
 </div></section>
 
-
+<section id="gallery"><div class="wrap">
+  <div class="head reveal"><div class="eyebrow">Gallery</div><h2>Our Engineering Work</h2></div>
+  <div class="gallery"><img class="reveal" src="img/photo-3.jpg" alt="Aerial view of LNG terminal with ship and storage tanks" loading="lazy" onerror="this.remove()"><img class="reveal" src="img/photo-4.jpg" alt="Industrial processing facility with piping and steel structure" loading="lazy" onerror="this.remove()"><img class="reveal" src="img/photo-5.jpg" alt="Large sphere storage tanks and construction crane at facility" loading="lazy" onerror="this.remove()"><img class="reveal" src="img/photo-6.jpg" alt="Industrial facility with multiple storage tanks and safety railings" loading="lazy" onerror="this.remove()"><img class="reveal" src="img/photo-7.jpg" alt="Large pipes and industrial equipment at processing facility" loading="lazy" onerror="this.remove()"><img class="reveal" src="img/photo-8.jpg" alt="Three large industrial silos in daytime landscape" loading="lazy" onerror="this.remove()"><img class="reveal" src="img/photo-9.jpg" alt="Robotic welding arms in automated factory assembly" loading="lazy" onerror="this.remove()"></div>
+</div></section>
 
 <section class="band"><div class="wrap reveal">
   <h2>Ready To Start Your Engineering Project</h2>
